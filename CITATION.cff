@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the release used for verification."
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Dong"
+title: "Verification programs for Harmonic functions and descent for the random 3x ± 1 iteration"
+version: "1.0.0"
+repository-code: "https://github.com/DongZhang1905/random-collatz-verification"
+url: "https://github.com/DongZhang1905/random-collatz-verification/releases/tag/v1.0.0"

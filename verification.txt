@@ -1,0 +1,62 @@
+Python 3.13.1, NumPy 2.1.3
+
+ althofer-IX-check.py 
+SHA256 f0d7f72a8359ea98e104ed6fcb1bd9911fe4aba0361e3967afc52f5665a5b4c8
+Numeric inequalities: True
+Reverse words, paired words, zero hits: (2114, 67092, 20107)
+
+ althofer-VII-check.py 
+SHA256 a9ac82b1a3a7bcb557176d17c1005576ce87c6897c5d326c0e185354fad18b50
+Offset checks: 37448
+Endpoint progression checks: 35868
+
+ althofer-VIII-check.py 
+SHA256 5fddbd55a8cf356d42b885af3f31bac414c8df3051733d3cecce841e214b6c43
+Words with signs and histogram entries: (88572, 65)
+Conditional moment checks: 891
+Binomial differences (finite range): 512
+
+ althofer-checks.py 
+SHA256 4a908d42c90ff88b990416aaea9aaad6b6072cddd1a3a3cecf1bd288eaa0daf3
+Exact constants and sample obstructing residues: OK
+Boundary lifts checked: 184
+Exit formula and likelihood ratio, paths checked: 41780
+Binary residue bijections and all exponent words of sums 1..12: OK
+
+ article-check.py 
+SHA256 a1dbdba882bbcf86c7be77d9861104a0b56b0885afeb156ad3cef253b2fe08bd
+Exceptional neighborhoods and unimodality: 240 transitions, 236 sequences.
+Affine recurrences and changes of the input high digits: 21844
+B.3: 0.9400961316 < theta < 0.9400961317 (rational bounds).
+Supplementary checks passed.
+
+ althofer23.py 
+SHA256 dfcf4c740ce75d81d06028a055cf086885edf87f16d9d83b06c8b8be76c4f298
+Generator passes: 141
+PASS. Classes: 2097152 H range: (0, 210555)
+Inequalities: 96468992 tight: 1048822 minimum slack: 0
+Certified lower density >= 86/171 for X_t = +/-1 (mod 2**23).
+
+ althofer-depth.py 
+SHA256 9b4170ccd4356024164461fd86ca724abd4e0b9f487f0575c7746a68bdc9cccf
+PASS. Classes: 2097152 H range: (0, 240908)
+Inequalities: 96468992 tight: 1047722 minimum slack: 0
+Threshold 76 cost 1800 minima [(119, 75), (1003, 74), (1307, 73)]
+Threshold 82 cost 1700 minima [(128, 81), (1209, 80), (1394, 79)]
+PASS. Both depths checked.
+
+ althofer-reverse.py 
+SHA256 aca0d023b72bfabc4613831655f6e8eac19693cbb15da8ca8389df44cf3104f4
+PASS. Large classes: 1062882 minimum integer slack: 13999555199
+Small inputs: 340 ; certified factor 1001/1000, exponent 47/50.
+
+ althofer-finite.py 
+SHA256 289995cadc2a87966f57fda900581d370497a7a7b255451595c8c5323eaf2932
+5 5 1042625479348 / 4611686018427387904 ceiling in units of 1e-9: 227
+99 95 50601401344035 / 4611686018427387904 ceiling in units of 1e-9: 10973
+999 959 679665996972432 / 4611686018427387904 ceiling in units of 1e-9: 147380
+9999 8193 10691027506415333 / 4611686018427387904 ceiling in units of 1e-9: 2318248
+99999 98303 131286440473412232 / 4611686018427387904 ceiling in units of 1e-9: 28468209
+999999 983039 1266671734809333479 / 4611686018427387904 ceiling in units of 1e-9: 274665650
+
+All selected checks passed.
